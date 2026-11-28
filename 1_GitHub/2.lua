@@ -1,4 +1,3 @@
-
 local function startBaselineHacks()
 local GameplayData = require("GameLua.GameCore.Data.GameplayData")
 local EPawnState   = import("EPawnState")
@@ -48,8 +47,8 @@ end
 -- ============================================================================
 _G.g_masterahsanyt_MagicConfig = _G.g_masterahsanyt_MagicConfig or {
     Enabled        = true,
-    Head           = 1.45,
-    Body           = 1.37,
+    Head           = 1.75,
+    Body           = 1.57,
     Legs           = 1.20,
     LongRangeBoost = true,
     ProneBoost     = true,
